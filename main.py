@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "I lost because I A/B tested my apology against the joke, and the apology won."
+ENTRY = "I lost because I A/B tested my apology against the joke; the apology won."
 
 
 def main() -> None:
